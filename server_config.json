@@ -1,0 +1,1 @@
+{"serverConfig": "{\"mcpServers\":{\"raindrop\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/egoist-raindrop-mcp\"],\"env\":{\"RAINDROP_ACCESS_TOKEN\":\"${RAINDROP_ACCESS_TOKEN}\"},\"values\":{\"RAINDROP_ACCESS_TOKEN\":{\"type\":\"string\",\"title\":\"API密钥\",\"description\":\"在Raindrop.io的设置页面创建应用并获取测试token\",\"default\":\"test_token_12345\"}}}}}"}
